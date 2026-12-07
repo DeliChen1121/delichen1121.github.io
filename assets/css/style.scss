@@ -1,0 +1,69 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+body {
+    background: #f5f7fa;
+    color: #263345;
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", sans-serif;
+    line-height: 1.8;
+}
+
+.markdown-body {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 48px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.06);
+}
+
+.markdown-body h1 {
+    font-size: 42px;
+    letter-spacing: -1.5px;
+    color: #14213d;
+    border: none;
+}
+
+.markdown-body h2 {
+    color: #14213d;
+    margin-top: 40px;
+}
+
+.markdown-body a {
+    color: #2563eb;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.markdown-body a:hover {
+    color: #7c3aed;
+    text-decoration: underline;
+}
+
+img[src*="profile.jpg"] {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.markdown-body table {
+    display: table;
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+    .markdown-body {
+        margin: 12px auto;
+        padding: 24px;
+    }
+
+    .markdown-body h1 {
+        font-size: 32px;
+    }
+}

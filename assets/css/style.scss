@@ -67,3 +67,7 @@ img[src*="profile.jpg"] {
         font-size: 32px;
     }
 }
+
+.markdown-body > h1:first-child {
+    display: none;
+}
